@@ -1,0 +1,50 @@
+{
+  "name": "mineral-dispatch-theme",
+  "slug": "mineral-dispatch",
+  "displayName": "Mineral & Dispatch Theme",
+  "description": "Five cool mineral dispatch cards as VS Code variants.",
+  "workName": "mineral-dispatch-demo",
+  "repo": "https://github.com/vaxicy/mineral-dispatch-theme",
+  "publisher": "lilinhuang",
+  "version": "1.0.0",
+  "license": "Non-Commercial License",
+  "variantCount": 5,
+  "variants": [
+    {
+      "slug": "night-panel",
+      "label": "Mineral & Dispatch - Night Panel",
+      "dark": true
+    },
+    {
+      "slug": "mineral-lens",
+      "label": "Mineral & Dispatch - Mineral Lens",
+      "dark": false
+    },
+    {
+      "slug": "slate-dispatch",
+      "label": "Mineral & Dispatch - Slate Dispatch",
+      "dark": false
+    },
+    {
+      "slug": "blue-notebook",
+      "label": "Mineral & Dispatch - Blue Notebook",
+      "dark": true
+    },
+    {
+      "slug": "cobalt-note",
+      "label": "Mineral & Dispatch - Cobalt Note",
+      "dark": true
+    }
+  ],
+  "collision": {
+    "enabled": false,
+    "threshold": 0.04
+  },
+  "logo": {
+    "selected": "05",
+    "candidateDir": "assets/logo-candidates"
+  },
+  "vsix": {
+    "out": "../mineral-dispatch-theme-1.0.0.vsix"
+  }
+}

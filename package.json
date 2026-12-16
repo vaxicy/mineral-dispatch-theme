@@ -1,0 +1,64 @@
+{
+  "name": "mineral-dispatch-theme",
+  "displayName": "Mineral & Dispatch Theme",
+  "description": "Five cool mineral dispatch cards as VS Code variants: Night Panel, Mineral Lens, Slate Dispatch, Blue Notebook and Cobalt Note.",
+  "version": "1.0.0",
+  "publisher": "lilinhuang",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "mineral",
+    "dispatch",
+    "slate",
+    "cobalt",
+    "notebook",
+    "blue",
+    "cool"
+  ],
+  "icon": "assets/icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "galleryBanner": {
+    "color": "#101418",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaxicy/mineral-dispatch-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mineral & Dispatch - Night Panel",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mineral-dispatch-night-panel-color-theme.json"
+      },
+      {
+        "label": "Mineral & Dispatch - Mineral Lens",
+        "uiTheme": "vs",
+        "path": "./themes/mineral-dispatch-mineral-lens-color-theme.json"
+      },
+      {
+        "label": "Mineral & Dispatch - Slate Dispatch",
+        "uiTheme": "vs",
+        "path": "./themes/mineral-dispatch-slate-dispatch-color-theme.json"
+      },
+      {
+        "label": "Mineral & Dispatch - Blue Notebook",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mineral-dispatch-blue-notebook-color-theme.json"
+      },
+      {
+        "label": "Mineral & Dispatch - Cobalt Note",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mineral-dispatch-cobalt-note-color-theme.json"
+      }
+    ]
+  }
+}
